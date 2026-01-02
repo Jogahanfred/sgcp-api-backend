@@ -1,0 +1,22 @@
+{
+  "units": [
+    {
+      "idUnit": "1",
+      "txName": "Unidad 1",
+      "txDescription": "Descripción de la unidad 1",
+      "nuOrder": 1
+    },
+    {
+      "idUnit": "2",
+      "txName": "Unidad 2",
+      "txDescription": "Descripción de la unidad 2",
+      "nuOrder": 2
+    },
+    {
+      "idUnit": "3",
+      "txName": "Unidad 3",
+      "txDescription": "Descripción de la unidad 3",
+      "nuOrder": 3
+    }
+  ]
+}
